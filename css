@@ -1,0 +1,53 @@
+/* ===========================
+   CSS Zen Garden - Natureza Minimalista
+   =========================== */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Paleta de cores base */
+:root {
+  --cor-fundo: #F4F9F4;
+  --cor-fonte: #2F3E46;
+  --cor-destaque: #6A994E;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-fonte);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Links */
+a {
+  color: var(--cor-destaque);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  color: var(--cor-destaque);
+  margin-bottom: 10px;
+}
+
+/* Parágrafos */
+p {
+  margin-bottom: 15px;
+}
+
+/* Layout inicial simples */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
